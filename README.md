@@ -54,6 +54,38 @@ Puis ouvrez l'adresse indiquée (souvent `http://localhost:3000`).
 
 ---
 
+
+## 🌐 Utilisation en ligne (GitHub Pages)
+
+Ce projet est compatible **GitHub Pages** et peut être utilisé directement en ligne à l'adresse :
+
+> **https://cestpassicomplexe.github.io/cadrage-studio/**
+
+### Pour activer GitHub Pages sur ce dépôt :
+
+1. Allez sur votre dépôt GitHub → **Settings** → **Pages** (dans la barre latérale).
+2. Sous "Source", sélectionnez la branche **`main`** et le dossier **`/(root)`**.
+3. Cliquez sur **Save**. GitHub va déployer le site automatiquement.
+4. Une fois le déploiement terminé (quelques minutes), l'URL ci-dessus deviendra disponible.
+
+> 💡 Astuce : Le site utilise des chemins d'importation relatifs, il est donc compatible avec le mode "Project Pages" (`/user/repo`) sans configuration supplémentaire.
+
+### Option — Cloner et tester en local avant de déployer :
+
+Vous pouvez tester le déploiement en local en utilisant un serveur :
+
+```bash
+# Avec Python 3
+python -m http.server 8000
+```
+Ouvrez ensuite `http://localhost:8000` pour vérifier que tout fonctionne correctement avant de pousser sur GitHub.
+
+```bash
+# Avec Node.js (npx)
+npx serve .
+```
+Ouvrez l'adresse indiquée (souvent `http://localhost:3000`).
+
 ## 📋 Mode d'emploi
 
 1. **Importez vos photos**  
